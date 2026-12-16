@@ -56,6 +56,7 @@
 | [0733-flood-fill](https://github.com/SahuParth2246/DSA/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/SahuParth2246/DSA/tree/main/0766-toeplitz-matrix/) | Easy |
 | [0827-making-a-large-island](https://github.com/SahuParth2246/DSA/tree/master/0827-making-a-large-island) |
+| [0845-longest-mountain-in-array](https://github.com/SahuParth2246/DSA/tree/master/0845-longest-mountain-in-array) |
 | [0875-koko-eating-bananas](https://github.com/SahuParth2246/DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0881-boats-to-save-people](https://github.com/SahuParth2246/DSA/tree/master/0881-boats-to-save-people) |
 | [0885-spiral-matrix-iii](https://github.com/SahuParth2246/DSA/tree/main/0885-spiral-matrix-iii/) | Medium |
@@ -319,6 +320,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SahuParth2246/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0658-find-k-closest-elements](https://github.com/SahuParth2246/DSA/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/SahuParth2246/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0845-longest-mountain-in-array](https://github.com/SahuParth2246/DSA/tree/master/0845-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/SahuParth2246/DSA/tree/master/0881-boats-to-save-people) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/SahuParth2246/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Sliding Window
@@ -340,6 +342,7 @@
 | [0410-split-array-largest-sum](https://github.com/SahuParth2246/DSA/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0494-target-sum](https://github.com/SahuParth2246/DSA/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/SahuParth2246/DSA/tree/master/0542-01-matrix) |
+| [0845-longest-mountain-in-array](https://github.com/SahuParth2246/DSA/tree/master/0845-longest-mountain-in-array) |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/SahuParth2246/DSA/tree/master/1155-number-of-dice-rolls-with-target-sum) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/SahuParth2246/DSA/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 ## Greedy
@@ -365,6 +368,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0845-longest-mountain-in-array](https://github.com/SahuParth2246/DSA/tree/master/0845-longest-mountain-in-array) |
 | [1291-sequential-digits](https://github.com/SahuParth2246/DSA/tree/main/1291-sequential-digits/) | Medium |
 ## Number Theory
 |  |
