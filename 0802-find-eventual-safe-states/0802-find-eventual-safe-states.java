@@ -10,8 +10,8 @@ class Solution {
         for(int u = 0;u<n;u++){
             for(int v : graph[u]){
                 list.get(v).add(u);
-                indegree[u]++;
             }  
+            indegree[u] = graph[u].length;
         }
         Deque <Integer> q = new ArrayDeque<>();
         for(int i = 0;i<n;i++){
