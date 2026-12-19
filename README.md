@@ -275,6 +275,7 @@
 | [0347-top-k-frequent-elements](https://github.com/SahuParth2246/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/SahuParth2246/DSA/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/SahuParth2246/DSA/tree/master/0692-top-k-frequent-words) |
+| [0743-network-delay-time](https://github.com/SahuParth2246/DSA/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/SahuParth2246/DSA/tree/main/0912-sort-an-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/SahuParth2246/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/SahuParth2246/DSA/tree/main/1046-last-stone-weight/) | Easy |
@@ -513,6 +514,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SahuParth2246/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0695-max-area-of-island](https://github.com/SahuParth2246/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/SahuParth2246/DSA/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/SahuParth2246/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/SahuParth2246/DSA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/SahuParth2246/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/SahuParth2246/DSA/tree/master/0827-making-a-large-island) |
@@ -587,6 +589,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SahuParth2246/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0695-max-area-of-island](https://github.com/SahuParth2246/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/SahuParth2246/DSA/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/SahuParth2246/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/SahuParth2246/DSA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/SahuParth2246/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/SahuParth2246/DSA/tree/master/0827-making-a-large-island) |
@@ -657,6 +660,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/SahuParth2246/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/SahuParth2246/DSA/tree/master/0210-course-schedule-ii) |
+| [0743-network-delay-time](https://github.com/SahuParth2246/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/SahuParth2246/DSA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/SahuParth2246/DSA/tree/master/0802-find-eventual-safe-states) |
 ## Graph Coloring
@@ -692,5 +696,10 @@
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/SahuParth2246/DSA/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/SahuParth2246/DSA/tree/master/1631-path-with-minimum-effort) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/SahuParth2246/DSA/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
