@@ -1,18 +1,19 @@
 class Solution {
     public int maxConsecutiveAnswers(String s, int k) {
         int i = 0;
+        int countT = 0, countF = 0;
         int max = 0;
         int ans = 0;
-        HashMap<Character, Integer> map = new HashMap<>();
 
         for (int r = 0; r < s.length(); r++) {
-            char rightChar = s.charAt(r);
-            map.put(rightChar, map.getOrDefault(rightChar, 0) + 1);
-            max = Math.max(max, map.get(rightChar));
+            if (s.charAt(r) == 'T') countT++;
+            else countF++;
+
+            max = Math.max(max, Math.max(countT, countF));
 
             while (r - i + 1 > max + k) {
-                char leftChar = s.charAt(i);
-                map.put(leftChar, map.get(leftChar) - 1);
+                if (s.charAt(i) == 'T') countT--;
+                else countF--;
                 i++;
             }
 
