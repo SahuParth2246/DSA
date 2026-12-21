@@ -1,35 +1,34 @@
 class Solution {
     public int minCostConnectPoints(int[][] points) {
         int n = points.length;
-        ArrayList<ArrayList<int[]>> adj = new ArrayList<>();
-        for (int i = 0; i < n; i++) {
-            adj.add(new ArrayList<>());
-        }
+        boolean[] vis = new boolean[n];
+        int[] minDist = new int[n];
+        Arrays.fill(minDist, Integer.MAX_VALUE);
+        minDist[0] = 0;
+
+        int sum = 0;
 
         for (int i = 0; i < n; i++) {
-            for (int j = i + 1; j < n; j++) {
-                int dist = Math.abs(points[i][0] - points[j][0]) 
-                        + Math.abs(points[i][1] - points[j][1]);
-                adj.get(i).add(new int[]{j, dist});
-                adj.get(j).add(new int[]{i, dist});
+            int u = -1;
+            int best = Integer.MAX_VALUE;
+
+            for (int v = 0; v < n; v++) {
+                if (!vis[v] && minDist[v] < best) {
+                    best = minDist[v];
+                    u = v;
+                }
             }
-        }
-        int [] vis = new int [n];
-        int sum = 0;
-        PriorityQueue <int []> pq = new PriorityQueue<>((a,b)-> Integer.compare(a[1],b[1]));
-        pq.offer(new int []{0,0});
-        while(!pq.isEmpty()){
-            int [] arr = pq.poll();
-            int u = arr[0];
-            int w = arr[1];
-            if(vis[u]==1)continue;
-            sum+=w;
-            vis[u]=1;
-            for(int [] it : adj.get(u)){
-                int v = it[0];
-                int x = it[1];
-                if(vis[v]==0){
-                    pq.offer(new int[]{v,x});
+
+            vis[u] = true;
+            sum += best;
+
+            for (int v = 0; v < n; v++) {
+                if (!vis[v]) {
+                    int dist = Math.abs(points[u][0] - points[v][0])
+                             + Math.abs(points[u][1] - points[v][1]);
+                    if (dist < minDist[v]) {
+                        minDist[v] = dist;
+                    }
                 }
             }
         }
