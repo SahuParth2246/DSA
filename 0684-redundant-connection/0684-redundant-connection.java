@@ -1,37 +1,43 @@
 class Solution {
+    int [] parent ;
+    int [] rank;
     public int[] findRedundantConnection(int[][] edges) {
         int n = edges.length;
-        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
-        for (int i = 0; i <= n; i++) {
-            adj.add(new ArrayList<>());
+        parent = new int[n+1];
+        rank = new int[n+1];
+        for(int i = 0;i<=n;i++){
+            parent[i]=i;
+            rank[i]=0;
         }
-
-        for (int[] edge : edges) {
+        for(int [] edge : edges){
             int u = edge[0];
             int v = edge[1];
-
-            int[] visited = new int[n + 1];
-            if (!adj.get(u).isEmpty() && !adj.get(v).isEmpty() && dfs(adj, u, v, -1, visited)) {
-                return edge;
+            if(!dsu(u,v)){
+                return new int []{u,v};
             }
-
-            adj.get(u).add(v);
-            adj.get(v).add(u);
         }
-
-        return new int[0];
+        return new int[]{0,0};
     }
-
-    public boolean dfs(ArrayList<ArrayList<Integer>> adj, int node, int target, int parent, int[] visited) {
-        if (node == target) return true;
-        visited[node] = 1;
-
-        for (int neighbor : adj.get(node)) {
-            if (neighbor == parent) continue;
-            if (visited[neighbor] == 0 && dfs(adj, neighbor, target, node, visited)) {
-                return true;
-            }
+    public int find(int node){
+        if(node==parent[node])return node;
+        int x = find(parent[node]);
+        parent[node]=x;
+        return x;
+    }
+    public boolean dsu(int u ,int v){
+        int up = find(u);
+        int vp = find(v);
+        if(up == vp)return false;
+        else if (rank[up]<rank[vp]){
+            parent[up]=vp;
         }
-        return false;
+        else if (rank[vp]<rank[up]){
+            parent[vp]=up;
+        }
+        else{
+            parent[vp]=up;
+            rank[up]++;
+        }
+        return true;
     }
 }
