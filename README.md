@@ -542,6 +542,7 @@
 | [0827-making-a-large-island](https://github.com/SahuParth2246/DSA/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/SahuParth2246/DSA/tree/master/1020-number-of-enclaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/SahuParth2246/DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/SahuParth2246/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/SahuParth2246/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SahuParth2246/DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/SahuParth2246/DSA/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -622,6 +623,7 @@
 | [1020-number-of-enclaves](https://github.com/SahuParth2246/DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SahuParth2246/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/SahuParth2246/DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/SahuParth2246/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1609-even-odd-tree](https://github.com/SahuParth2246/DSA/tree/master/1609-even-odd-tree) |
 | [1631-path-with-minimum-effort](https://github.com/SahuParth2246/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/SahuParth2246/DSA/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
@@ -679,6 +681,7 @@
 | [0785-is-graph-bipartite](https://github.com/SahuParth2246/DSA/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/SahuParth2246/DSA/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/SahuParth2246/DSA/tree/master/1020-number-of-enclaves) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/SahuParth2246/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1584-min-cost-to-connect-all-points](https://github.com/SahuParth2246/DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/SahuParth2246/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/SahuParth2246/DSA/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -691,6 +694,7 @@
 | [0743-network-delay-time](https://github.com/SahuParth2246/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/SahuParth2246/DSA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/SahuParth2246/DSA/tree/master/0802-find-eventual-safe-states) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/SahuParth2246/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/SahuParth2246/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1584-min-cost-to-connect-all-points](https://github.com/SahuParth2246/DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/SahuParth2246/DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
