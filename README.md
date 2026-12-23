@@ -57,6 +57,7 @@
 | [0733-flood-fill](https://github.com/SahuParth2246/DSA/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/SahuParth2246/DSA/tree/main/0766-toeplitz-matrix/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/SahuParth2246/DSA/tree/master/0778-swim-in-rising-water) |
+| [0795-number-of-subarrays-with-bounded-maximum](https://github.com/SahuParth2246/DSA/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0827-making-a-large-island](https://github.com/SahuParth2246/DSA/tree/master/0827-making-a-large-island) |
 | [0845-longest-mountain-in-array](https://github.com/SahuParth2246/DSA/tree/master/0845-longest-mountain-in-array) |
 | [0875-koko-eating-bananas](https://github.com/SahuParth2246/DSA/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -348,6 +349,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SahuParth2246/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0658-find-k-closest-elements](https://github.com/SahuParth2246/DSA/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/SahuParth2246/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0795-number-of-subarrays-with-bounded-maximum](https://github.com/SahuParth2246/DSA/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0845-longest-mountain-in-array](https://github.com/SahuParth2246/DSA/tree/master/0845-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/SahuParth2246/DSA/tree/master/0881-boats-to-save-people) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/SahuParth2246/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
