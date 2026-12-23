@@ -94,6 +94,7 @@
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/SahuParth2246/DSA/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2326-spiral-matrix-iv](https://github.com/SahuParth2246/DSA/tree/main/2326-spiral-matrix-iv/) | Medium |
 | [2373-largest-local-values-in-a-matrix](https://github.com/SahuParth2246/DSA/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/SahuParth2246/DSA/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/SahuParth2246/DSA/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/SahuParth2246/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/SahuParth2246/DSA/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -237,6 +238,7 @@
 | [1854-maximum-population-year](https://github.com/SahuParth2246/DSA/tree/main/1854-maximum-population-year/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/SahuParth2246/DSA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/SahuParth2246/DSA/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/SahuParth2246/DSA/tree/master/2398-maximum-number-of-robots-within-budget) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -298,6 +300,7 @@
 | [1631-path-with-minimum-effort](https://github.com/SahuParth2246/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/SahuParth2246/DSA/tree/main/1738-find-kth-largest-xor-coordinate-value/) | Medium |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/SahuParth2246/DSA/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/SahuParth2246/DSA/tree/master/2398-maximum-number-of-robots-within-budget) |
 ## Quickselect
 |  |
 | ------- |
@@ -332,6 +335,7 @@
 | [1838-frequency-of-the-most-frequent-element](https://github.com/SahuParth2246/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/SahuParth2246/DSA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/SahuParth2246/DSA/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/SahuParth2246/DSA/tree/master/2398-maximum-number-of-robots-within-budget) |
 ## Two Pointers
 |  |
 | ------- |
@@ -358,6 +362,7 @@
 | [1838-frequency-of-the-most-frequent-element](https://github.com/SahuParth2246/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/SahuParth2246/DSA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/SahuParth2246/DSA/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/SahuParth2246/DSA/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/SahuParth2246/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/SahuParth2246/DSA/tree/master/2799-count-complete-subarrays-in-an-array) |
 ## Dynamic Programming
@@ -787,10 +792,12 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/SahuParth2246/DSA/tree/master/0239-sliding-window-maximum) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/SahuParth2246/DSA/tree/master/2398-maximum-number-of-robots-within-budget) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/SahuParth2246/DSA/tree/master/0239-sliding-window-maximum) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/SahuParth2246/DSA/tree/master/2398-maximum-number-of-robots-within-budget) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
