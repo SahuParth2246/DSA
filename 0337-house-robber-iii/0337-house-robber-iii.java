@@ -3,7 +3,7 @@ class Solution {
         return solve(root, new HashMap<>());
     }
 
-    private int solve(TreeNode node, HashMap<TreeNode, Integer> map) {
+    public int solve(TreeNode node, HashMap<TreeNode, Integer> map) {
         if (node == null) return 0;
         if (map.containsKey(node)) return map.get(node);
 
