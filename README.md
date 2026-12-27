@@ -67,6 +67,7 @@
 | [0881-boats-to-save-people](https://github.com/SahuParth2246/DSA/tree/master/0881-boats-to-save-people) |
 | [0885-spiral-matrix-iii](https://github.com/SahuParth2246/DSA/tree/main/0885-spiral-matrix-iii/) | Medium |
 | [0912-sort-an-array](https://github.com/SahuParth2246/DSA/tree/main/0912-sort-an-array/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/SahuParth2246/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/SahuParth2246/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/SahuParth2246/DSA/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/SahuParth2246/DSA/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
@@ -153,6 +154,7 @@
 | [0778-swim-in-rising-water](https://github.com/SahuParth2246/DSA/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/SahuParth2246/DSA/tree/master/0827-making-a-large-island) |
 | [0885-spiral-matrix-iii](https://github.com/SahuParth2246/DSA/tree/main/0885-spiral-matrix-iii/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/SahuParth2246/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/SahuParth2246/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/SahuParth2246/DSA/tree/master/1020-number-of-enclaves) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/SahuParth2246/DSA/tree/main/1074-number-of-submatrices-that-sum-to-target/) | Hard |
@@ -387,6 +389,7 @@
 | [0494-target-sum](https://github.com/SahuParth2246/DSA/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/SahuParth2246/DSA/tree/master/0542-01-matrix) |
 | [0845-longest-mountain-in-array](https://github.com/SahuParth2246/DSA/tree/master/0845-longest-mountain-in-array) |
+| [0931-minimum-falling-path-sum](https://github.com/SahuParth2246/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/SahuParth2246/DSA/tree/master/1155-number-of-dice-rolls-with-target-sum) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/SahuParth2246/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/SahuParth2246/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
