@@ -46,6 +46,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/SahuParth2246/DSA/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0289-game-of-life](https://github.com/SahuParth2246/DSA/tree/main/0289-game-of-life/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/SahuParth2246/DSA/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SahuParth2246/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0347-top-k-frequent-elements](https://github.com/SahuParth2246/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/SahuParth2246/DSA/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0417-pacific-atlantic-water-flow](https://github.com/SahuParth2246/DSA/tree/master/0417-pacific-atlantic-water-flow) |
@@ -146,6 +147,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/SahuParth2246/DSA/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0289-game-of-life](https://github.com/SahuParth2246/DSA/tree/main/0289-game-of-life/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/SahuParth2246/DSA/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SahuParth2246/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/SahuParth2246/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/SahuParth2246/DSA/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/SahuParth2246/DSA/tree/master/0695-max-area-of-island) |
@@ -383,6 +385,7 @@
 | [0198-house-robber](https://github.com/SahuParth2246/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/SahuParth2246/DSA/tree/master/0213-house-robber-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/SahuParth2246/DSA/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SahuParth2246/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0337-house-robber-iii](https://github.com/SahuParth2246/DSA/tree/master/0337-house-robber-iii) |
 | [0392-is-subsequence](https://github.com/SahuParth2246/DSA/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/SahuParth2246/DSA/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -407,6 +410,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/SahuParth2246/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0241-different-ways-to-add-parentheses](https://github.com/SahuParth2246/DSA/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SahuParth2246/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Counting
 |  |
 | ------- |
@@ -550,6 +554,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SahuParth2246/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/SahuParth2246/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/SahuParth2246/DSA/tree/master/0257-binary-tree-paths) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SahuParth2246/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0337-house-robber-iii](https://github.com/SahuParth2246/DSA/tree/master/0337-house-robber-iii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/SahuParth2246/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0437-path-sum-iii](https://github.com/SahuParth2246/DSA/tree/master/0437-path-sum-iii) |
@@ -634,6 +639,7 @@
 | [0207-course-schedule](https://github.com/SahuParth2246/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/SahuParth2246/DSA/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/SahuParth2246/DSA/tree/master/0226-invert-binary-tree) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SahuParth2246/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/SahuParth2246/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0513-find-bottom-left-tree-value](https://github.com/SahuParth2246/DSA/tree/master/0513-find-bottom-left-tree-value) |
 | [0542-01-matrix](https://github.com/SahuParth2246/DSA/tree/master/0542-01-matrix) |
@@ -721,6 +727,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/SahuParth2246/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/SahuParth2246/DSA/tree/master/0210-course-schedule-ii) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SahuParth2246/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0684-redundant-connection](https://github.com/SahuParth2246/DSA/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/SahuParth2246/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/SahuParth2246/DSA/tree/master/0785-is-graph-bipartite) |
@@ -744,12 +751,14 @@
 | ------- |
 | [0207-course-schedule](https://github.com/SahuParth2246/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/SahuParth2246/DSA/tree/master/0210-course-schedule-ii) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SahuParth2246/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0802-find-eventual-safe-states](https://github.com/SahuParth2246/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/SahuParth2246/DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/SahuParth2246/DSA/tree/master/0207-course-schedule) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SahuParth2246/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Timsort
 |  |
 | ------- |
